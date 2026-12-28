@@ -97,7 +97,7 @@ El proyecto se basa en una arquitectura orientada a la **Separación de Responsa
 La aplicación consume datos de dos fuentes principales:
 
 - **Aviationstack:** Obtención de números de vuelo, rutas (IATA), horarios programados y estados de retraso.
-- **OpenWeather:** Información sobre temperatura yTens tota la raó, m'he inventat carpetes com `context`, `hooks` o `services` pensant en estructures de React genèriques, però el teu projecte és molt més net i va directe al gra.
+- **OpenWeather:** Información sobre temperatura y condiciones meteorológicas.
 
 ---
 
